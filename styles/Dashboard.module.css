@@ -1,0 +1,307 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.5rem;
+  color: #1e3c72;
+}
+
+.header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  padding: 40px;
+  text-align: center;
+  margin: 0;
+}
+
+.header h1 {
+  font-size: 2.8rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
+}
+
+.filterPanel {
+  background: white;
+  padding: 25px 30px;
+  margin: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 2px solid #e1e8ed;
+}
+
+.filterRow {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filterItem {
+  flex: 1;
+  min-width: 200px;
+}
+
+.filterLabel {
+  font-weight: 700;
+  color: #1e3c72;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.filterInput {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.rangeValue {
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+.tabs {
+  background: white;
+  padding: 0 30px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.tabList {
+  display: flex;
+  list-style: none;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.tabItem {
+  padding: 15px 20px;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.tabItem:hover {
+  background-color: #f8f9fa;
+}
+
+.tabItem.active {
+  border-bottom-color: #1e3c72;
+  color: #1e3c72;
+}
+
+.tabContent {
+  padding: 30px;
+  background: white;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.metricCard {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.metricIcon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.metricValue {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.metricLabel {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.chartContainer {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.08);
+  border: 1px solid #e1e8ed;
+}
+
+.chartTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chartIcon {
+  font-size: 1.2rem;
+  color: #1e3c72;
+}
+
+.chartPlaceholder {
+  height: 300px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 1.1rem;
+  border: 2px dashed #dee2e6;
+  text-align: center;
+  padding: 20px;
+}
+
+.insightsSection {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-top: 30px;
+}
+
+.insightsTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.insightsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.insightCard {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.insightCardTitle {
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.insightHighlight {
+  font-weight: bold;
+  color: #f39c12;
+}
+
+.insightText {
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.adoptionRatesTab,
+.trendsTab,
+.insightsTab {
+  text-align: center;
+  padding: 40px;
+}
+
+.adoptionRatesTab h2,
+.trendsTab h2,
+.insightsTab h2 {
+  color: #1e3c72;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.adoptionRatesTab p,
+.trendsTab p,
+.insightsTab p {
+  color: #6c757d;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .filterRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .header p {
+    font-size: 1rem;
+  }
+  
+  .filterPanel {
+    margin: 20px 15px;
+    padding: 20px;
+  }
+  
+  .tabContent {
+    padding: 20px;
+  }
+  
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}
